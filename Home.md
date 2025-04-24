@@ -3,11 +3,11 @@
 
 ## 👥 Group: CoDDesigning
 
-- **Bora Kafadar**
-- **Eylül Ündem**
-- **Vural Şimşir**
-- **Yaşar Delibaş**
-- **Zeynel Yıldırım**
+- **[Bora Kafadar](Bora-Kafadar)**
+- **[Eylül Ündem](Eylül-Ündem)**
+- **[Vural Şimşir](Vural-Şimşir)**
+- **[Yaşar Delibaş](Yaşar-Delibaş)**
+- **[Zeynel Yıldırım](Zeynel-Yıldırım)**
 
 ---
 
