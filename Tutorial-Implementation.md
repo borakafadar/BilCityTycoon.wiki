@@ -24,7 +24,3 @@ Each tutorial step features:
 
 ---
 
-## 🧱 Structure
-
-```java
-public class Tutorial
